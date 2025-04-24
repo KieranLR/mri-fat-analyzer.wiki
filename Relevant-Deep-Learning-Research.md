@@ -13,7 +13,6 @@ https://www.sciencedirect.com/science/article/pii/S2950363924000206
 Deep learning-based structure segmentation and intramuscular
 fat annotation on lumbar magnetic resonance imaging
 https://pubmed.ncbi.nlm.nih.gov/39291096/
-References [2], [4], [5], [6]
 
 [4] August 2023
 Deep Learning Based Automated Magnetic Resonance Image Segmentation of the Lumbar Structure and its adjacent structures at the l4/5 level
