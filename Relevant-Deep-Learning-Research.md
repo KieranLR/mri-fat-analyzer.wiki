@@ -112,3 +112,12 @@ https://spider.grand-challenge.org/
 
 [4] Spine Generic Project
 https://github.com/spine-generic
+
+[5] Verse Dataset
+https://github.com/anjany/verse
+
+[6] Vertebral Bodies dataset on huggingface
+https://huggingface.co/datasets/fhofmann/VertebralBodiesCT-Labels
+
+[7] Lumbar Spine Mri Dataset
+https://huggingface.co/datasets/UniDataPro/lumbar-spine-mri
