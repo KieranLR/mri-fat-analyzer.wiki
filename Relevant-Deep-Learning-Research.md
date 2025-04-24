@@ -103,6 +103,9 @@ https://link.springer.com/chapter/10.1007/978-3-030-59725-2_63
 [1] nnU-Net github repository
 https://github.com/MIC-DKFZ/nnUNet
 
+[1.5] TotalSegmentator Research
+https://pubs.rsna.org/doi/10.1148/ryai.230024
+
 [2] totalspineseg repository
 https://github.com/neuropoly/totalspineseg
 
