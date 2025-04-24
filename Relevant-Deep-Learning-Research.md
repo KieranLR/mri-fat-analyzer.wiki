@@ -124,3 +124,6 @@ https://huggingface.co/datasets/fhofmann/VertebralBodiesCT-Labels
 
 [7] Lumbar Spine Mri Dataset
 https://huggingface.co/datasets/UniDataPro/lumbar-spine-mri
+
+[8] Deep learning Spine Segmentation Guide using nnunet
+https://github.com/amine0110/spine-segmentation-nnunet
