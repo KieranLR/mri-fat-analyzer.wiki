@@ -130,3 +130,6 @@ https://github.com/amine0110/spine-segmentation-nnunet
 
 [9] Automated Muscle and Fat segmentation code
 https://github.com/[mazurowski-lab/CT-Muscle-and-Fat-Segmentation](https://github.com/mazurowski-lab/CT-Muscle-and-Fat-Segmentation)
+
+[10] Lumbar Muscle Segmentation code
+https://github.com/sillyboy1213/lumbar-muscle-segmentation/tree/main
