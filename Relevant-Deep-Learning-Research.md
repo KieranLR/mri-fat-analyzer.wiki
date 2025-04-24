@@ -127,3 +127,6 @@ https://huggingface.co/datasets/UniDataPro/lumbar-spine-mri
 
 [8] Deep learning Spine Segmentation Guide using nnunet
 https://github.com/amine0110/spine-segmentation-nnunet
+
+[9] Automated Muscle and Fat segmentation code
+https://github.com/[mazurowski-lab/CT-Muscle-and-Fat-Segmentation](https://github.com/mazurowski-lab/CT-Muscle-and-Fat-Segmentation)
