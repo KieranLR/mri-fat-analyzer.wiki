@@ -98,6 +98,10 @@ https://link.springer.com/chapter/10.1007/978-3-030-35288-2_46
 [28] Segmentation of Paraspinal Muscles at Varied Lumbar Spinal Levels by Explicit Saliency-Aware Learning
 https://link.springer.com/chapter/10.1007/978-3-030-59725-2_63
 
+[29] Joint Paraspinal Muscle Segmentation and Inter-rater Labeling Variability Prediction with Multi-task TransUNet
+https://link.springer.com/chapter/10.1007/978-3-031-16749-2_12
+
+have sample weights here: https://github.com/[HealthX-Lab/ParaspinalMuscleSeg](https://github.com/HealthX-Lab/ParaspinalMuscleSeg/tree/main)/tree/main
 
 ## Other
 [1] nnU-Net github repository
